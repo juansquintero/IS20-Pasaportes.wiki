@@ -24,3 +24,13 @@ Aqui estan los botones principales, **Login** para iniciar sesion y **Manual** p
 
 ![Boton](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/entrarManual.png)
 
+**Recuperar constraseña**
+
+Aqui se es redirigido al formato para recuperar contraseña
+
+![Recuperar](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/recuperarContrase%C3%B1a.png)
+
+Este es el formato donde se introduce el correo para la recuperacion.
+
+![](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/formatoRecuperarContrase%C3%B1a.png)
+
