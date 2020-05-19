@@ -34,3 +34,23 @@ Este es el formato donde se introduce el correo para la recuperacion.
 
 ![](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/formatoRecuperarContrase%C3%B1a.png)
 
+**Administrador - Menu**
+
+Aqui se muestran todas las opciones disponibles para el uso del administrador
+
+![](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/opcionesMenuAdmin.png)
+
+**Mostrar usuarios**
+
+Aqui puede ver y realizar cambios a las tres categorias de usuarios
+
+![](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/modificarMenu.png)
+
+Aqui se ve un ejemplo de como se veria 
+
+![](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/ModificarUsuarios.png)
+
+Y al presionar el boton editar este se cambia a modo editar, encambio cuando se presiona borrar este elimina el registro
+
+![](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/modficarBenef.png)
+
