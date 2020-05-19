@@ -53,4 +53,5 @@ Aqui se ve un ejemplo de como se veria
 Y al presionar el boton editar este se cambia a modo editar, encambio cuando se presiona borrar este elimina el registro
 
 ![](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/modficarBenef.png)
+Despues de esto puede clickar en **Update** para actualizar el registro o **Cancel** para cancelar el proceso
 
