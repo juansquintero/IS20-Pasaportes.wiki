@@ -20,3 +20,7 @@ Aqui es donde se inicia sesion
 
 ![Login](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/login.png)
 
+Aqui estan los botones principales, **Login** para iniciar sesion y **Manual** para ver el manual de uso.
+
+![Boton](https://github.com/juansquintero/IS20-Pasaportes/blob/master/IS20-Pasaportes/Manual/img/entrarManual.png)
+
